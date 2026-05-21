@@ -1,6 +1,6 @@
 {
-  "name": "Lakme Salon Hoshiarpur Demo",
-  "description": "A premium, modern single-page demo website for Lakme Salon Hoshiarpur featuring services and booking calls to action.",
+  "name": "Crystal Look Salon & Academy",
+  "description": "Premium, modern demo website for Crystal Look Unisex Salon & Academy Hoshiarpur.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
