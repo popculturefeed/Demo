@@ -1,0 +1,6 @@
+{
+  "name": "Lakme Salon Hoshiarpur Demo",
+  "description": "A premium, modern single-page demo website for Lakme Salon Hoshiarpur featuring services and booking calls to action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
